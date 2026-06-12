@@ -29,7 +29,7 @@ pip install -r requirements.txt
 - Add a task:
 
 ```bash
-python main.py add-task --title "Take the assistants for a treat"
+python main.py add-task --title "Take the assistants for a treat" --project 1 --assign 2
 ```
 
 - List projects / tasks: run `python main.py --help` to see available commands.
